@@ -11,6 +11,20 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <title>Prasudhi A | Odoo Techno-Functional Consultant</title>
+    <style>
+        /* layout fixes for new content */
+        .services_card_1 { height: auto !important; min-height: 0 !important; padding-bottom: 24px; }
+        .exp-card { background: rgba(0,0,0,0.6); border: 1px solid rgba(0,255,255,0.45); border-radius: 12px;
+            padding: 24px; height: auto; width: 100%; color: #fff; }
+        .exp-card h4 { font-size: 1.25rem; margin-bottom: 6px; }
+        .exp-card .exp-meta { color: rgba(191,239,239,0.85); font-size: .95rem; margin-bottom: 14px; }
+        .exp-card ul { padding-left: 20px; margin: 0; }
+        .exp-card li { margin: 6px 0; line-height: 1.5; }
+        #experience, #services { overflow: visible; }
+        .services_cards { margin-bottom: 24px; }
+        .photo_text1 { font-size: 1rem; }
+        @media (min-width: 992px) { .content_div h1.name1 { font-size: 3rem; } }
+    </style>
     <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
@@ -86,38 +100,42 @@
 
     <div class="container my-5" id="experience">
         <h1 class="services_heading">My <span class="services_heading_span">Experience</span></h1>
-        <div class="p-4 services_card_1 mt-4" data-aos="fade-up">
-            <h4 class="service_heading mb-1">Odoo Developer, Techno-Functional Consultant</h4>
-            <p class="service_text mb-3">Cybrosys Technologies &middot; Calicut, India &middot; Apr 2025 to Dec 2026</p>
-            <ul class="service_text">
-                <li>Customised and maintained Odoo modules across Sales, CRM, Inventory, Manufacturing, Website and HR.</li>
-                <li>Migrated custom modules and configurations from older Odoo versions to newer releases.</li>
-                <li>Automated business workflows with server actions, scheduled actions and automated emails.</li>
-                <li>Built QWeb templates for personalised reports and invoices, and customised PDF and XLSX reports.</li>
-                <li>Customised Odoo Website and eCommerce using HTML, CSS and JavaScript.</li>
-                <li>Integrated third-party applications through RESTful APIs for data sync and process automation.</li>
-            </ul>
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="exp-card" data-aos="fade-up">
+                    <h4>Odoo Developer, Techno-Functional Consultant</h4>
+                    <div class="exp-meta">Cybrosys Technologies &middot; Calicut, India &middot; Apr 2025 to Dec 2026</div>
+                    <ul>
+                        <li>Customised and maintained Odoo modules across Sales, CRM, Inventory, Manufacturing, Website and HR.</li>
+                        <li>Migrated custom modules and configurations from older Odoo versions to newer releases.</li>
+                        <li>Automated business workflows with server actions, scheduled actions and automated emails.</li>
+                        <li>Built QWeb templates for personalised reports and invoices, and customised PDF and XLSX reports.</li>
+                        <li>Customised Odoo Website and eCommerce using HTML, CSS and JavaScript.</li>
+                        <li>Integrated third-party applications through RESTful APIs for data sync and process automation.</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </div>
 
     <div class="container-fluid services_more" id="services">
         <h1 class="services_heading">My <span class="services_heading_span">Skills</span></h1>
         <div class="row">
-            <div class="col-lg-4 col-md-6 col-sm-12 col-12 services_cards">
+            <div class="col-12 col-md-6 col-lg-4 services_cards">
                 <div class="services_card_1" data-aos="fade-up">
                     <p class="service_icon"><i class="bi bi-gear-wide-connected"></i></p>
                     <p class="service_heading">Odoo Development</p>
                     <p class="service_text">Custom module development, Odoo ORM, workflow and business logic, Odoo Studio, web controllers, server and scheduled actions, and multi-company and multi-warehouse setup.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-md-6 col-sm-12 col-12 services_cards">
+            <div class="col-12 col-md-6 col-lg-4 services_cards">
                 <div class="services_card_1" data-aos="fade-up">
                     <p class="service_icon"><i class="bi bi-file-earmark-bar-graph"></i></p>
                     <p class="service_heading">Reports &amp; Front End</p>
                     <p class="service_text">QWeb, PDF and XLSX reports, OWL JS, JavaScript, HTML and CSS for website and eCommerce customisation, plus data import/export and migration.</p>
                 </div>
             </div>
-            <div class="col-lg-4 col-md-6 col-sm-12 col-12 services_cards">
+            <div class="col-12 col-md-6 col-lg-4 services_cards">
                 <div class="services_card_1" data-aos="fade-up">
                     <p class="service_icon"><i class="bi bi-diagram-3"></i></p>
                     <p class="service_heading">Integrations &amp; Tools</p>
