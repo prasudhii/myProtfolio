@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <title>Prasudhi A | Odoo Techno-Functional Consultant</title>
+    <style>
+        /* layout fixes for new content */
+        .services_card_1 { height: auto !important; min-height: 0 !important; padding-bottom: 24px; }
+        .exp-card { background: rgba(0,0,0,0.6); border: 1px solid rgba(0,255,255,0.45); border-radius: 12px;
+            padding: 24px; height: auto; width: 100%; color: #fff; }
+        .exp-card h4 { font-size: 1.25rem; margin-bottom: 6px; }
+        .exp-card .exp-meta { color: rgba(191,239,239,0.85); font-size: .95rem; margin-bottom: 14px; }
+        .exp-card ul { padding-left: 20px; margin: 0; }
+        .exp-card li { margin: 6px 0; line-height: 1.5; }
+        #experience, #services { overflow: visible; }
+        .services_cards { margin-bottom: 24px; }
+        .photo_text1 { font-size: 1rem; }
+        @media (min-width: 992px) { .content_div h1.name1 { font-size: 3rem; } }
+    </style>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top navbar1">
+        <div class="container">
+            <a class="navbar-item nav_text_1" href="#">Portfolio</a>
+            <button class="navbar-toggler border-light nav-btn" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-item mx-3 nav_text_2" href="#home"><b>H</b>ome</a></li>
+                    <li class="nav-item"><a class="nav-item mx-3 nav_text_2" href="#aboutme"><b>A</b>bout Me</a></li>
+                    <li class="nav-item"><a class="nav-item mx-3 nav_text_2" href="#experience"><b>E</b>xperience</a></li>
+                    <li class="nav-item"><a class="nav-item mx-3 nav_text_2" href="#services"><b>S</b>kills</a></li>
+                    <li class="nav-item"><a class="nav-item mx-3 nav_text_2" href="#project"><b>P</b>rojects</a></li>
+                    <li class="nav-item"><a class="nav-item mx-3 nav_text_2" href="#contact"><b>C</b>ontact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid py-4 all" id="home">
+        <div class="container home">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                    <div class="div photo" data-aos="zoom-in">
+                        <h2 class="name">PRASUDHI A</h2>
+                        <div class="lisa"></div>
+                        <div class="row photo_text">
+                            <p class="photo_text1">Specialization :</p>
+                            <p class="photo_text1 bold">Odoo Techno-Functional Consultant</p>
+                        </div>
+                        <div class="icons">
+                            <a href="https://github.com/prasudhii" target="_blank"><i class="bi bi-github icon"></i></a>
+                            <a href="https://linkedin.com/in/prasudhi" target="_blank" class="mx-3"><i class="bi bi-linkedin icon"></i></a>
+                            <a href="mailto:prasu1602@gmail.com"><i class="bi bi-envelope-fill icon"></i></a>
+                        </div>
+                        <a href="#contact"><button class="button">Let's Work Together <i class="bi bi-person-plus"></i></button></a>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-6 col-12 content">
+                    <div class="content_div" data-aos="zoom-in">
+                        <h1 class="name1">I'm Prasudhi A</h1>
+                        <h1 class="name2">Odoo 15 to 19 | Python | XML | QWeb</h1>
+                        <h1 class="name2">Odoo Developer &amp; Techno-Functional Consultant</h1>
+                        <a href="https://github.com/prasudhii" target="_blank" class="btn_home">My Works <i class="bi bi-database-down"></i></a>
+                        <button onclick="downloadPDF()" class="download-btn btn_home">Download CV <i class="bi bi-download"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container about" id="aboutme">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12 com1-12 about_pic" data-aos="zoom-in">
+                <div class="pic">
+                    <p class="about_pic_text"></p>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 com1-12" data-aos="zoom-in">
+                <h1 class="about_heading1">About <span class="about_heading1_text">Me</span></h1>
+                <h4 class="about_heading2">Odoo Techno-Functional Consultant</h4>
+                <p class="about_paragraph">I work between business requirements and technical implementation. I analyse ERP workflows, then build and customise Odoo modules to fit them, and test the business logic before it reaches users. My work spans Sales, CRM, Purchase, Accounting, Inventory, HR, Manufacturing and Website, and I have migrated custom modules across Odoo releases. I have about 1.5 years of Odoo experience.</p>
+                <br>
+                <a class="btn_about" href="./aboutMe.html">More About Me</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5" id="experience">
+        <h1 class="services_heading">My <span class="services_heading_span">Experience</span></h1>
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="exp-card" data-aos="fade-up">
+                    <h4>Odoo Developer, Techno-Functional Consultant</h4>
+                    <div class="exp-meta">Cybrosys Technologies &middot; Calicut, India &middot; Apr 2025 to Dec 2026</div>
+                    <ul>
+                        <li>Customised and maintained Odoo modules across Sales, CRM, Inventory, Manufacturing, Website and HR.</li>
+                        <li>Migrated custom modules and configurations from older Odoo versions to newer releases.</li>
+                        <li>Automated business workflows with server actions, scheduled actions and automated emails.</li>
+                        <li>Built QWeb templates for personalised reports and invoices, and customised PDF and XLSX reports.</li>
+                        <li>Customised Odoo Website and eCommerce using HTML, CSS and JavaScript.</li>
+                        <li>Integrated third-party applications through RESTful APIs for data sync and process automation.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid services_more" id="services">
+        <h1 class="services_heading">My <span class="services_heading_span">Skills</span></h1>
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4 services_cards">
+                <div class="services_card_1" data-aos="fade-up">
+                    <p class="service_icon"><i class="bi bi-gear-wide-connected"></i></p>
+                    <p class="service_heading">Odoo Development</p>
+                    <p class="service_text">Custom module development, Odoo ORM, workflow and business logic, Odoo Studio, web controllers, server and scheduled actions, and multi-company and multi-warehouse setup.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 services_cards">
+                <div class="services_card_1" data-aos="fade-up">
+                    <p class="service_icon"><i class="bi bi-file-earmark-bar-graph"></i></p>
+                    <p class="service_heading">Reports &amp; Front End</p>
+                    <p class="service_text">QWeb, PDF and XLSX reports, OWL JS, JavaScript, HTML and CSS for website and eCommerce customisation, plus data import/export and migration.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 services_cards">
+                <div class="services_card_1" data-aos="fade-up">
+                    <p class="service_icon"><i class="bi bi-diagram-3"></i></p>
+                    <p class="service_heading">Integrations &amp; Tools</p>
+                    <p class="service_text">REST APIs, third-party API integration, payment provider integration, PostgreSQL, Git, Odoo.sh basics, Docker and Postman.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container project" id="project">
+        <h1 class="project_heading">My <span class="project_heading_span">Projects</span></h1>
+        <div class="row mt-5">
+            <ul>
+                <li><h4><a href="https://github.com/prasudhii" target="_blank">Freight Management, Odoo 20</a> <small class="text-secondary">Quotations, shipments, cargo, customs, role-based access</small></h4></li>
+                <li><h4><a href="https://github.com/prasudhii" target="_blank">Hospital Management System</a> <small class="text-secondary">Custom Odoo modules and workflows</small></h4></li>
+                <li><h4><a href="https://github.com/prasudhii" target="_blank">OHRMS Community Edition, Odoo 19</a> <small class="text-secondary">HR features and enhancements</small></h4></li>
+                <li><h4><a href="https://github.com/prasudhii" target="_blank">Odoo App Store Applications</a> <small class="text-secondary">HR Holiday Generator, Odoo iCalendar Integration, Inventory Advanced Reports, Login Using QR and more</small></h4></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container contact" id="contact">
+        <div class="row">
+            <div data-aos="zoom-in-up">
+                <h1 class="contact_headind1">Contact <span class="contact_headind1_span">Me</span></h1>
+                <h4 class="contact_headind2">Let's Work Together</h4>
+                <p class="contact_headind4"><i class="bi bi-envelope-at-fill"></i> <a href="mailto:prasu1602@gmail.com">prasu1602@gmail.com</a></p>
+                <p class="contact_headind3"><i class="bi bi-telephone-fill"></i> +91 6282615626</p>
+                <p class="contact_headind3"><i class="bi bi-linkedin"></i> <a href="https://linkedin.com/in/prasudhi" target="_blank">linkedin.com/in/prasudhi</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-12 d-flex justify-content-center footer">
+                <div class="text-center" data-aos="flip-up">
+                    <h3 class="footer_heading">Prasudhi A</h3>
+                    <h6 class="footer_heading">Odoo Techno-Functional Consultant &middot; Kerala, India</h6>
+                    <p class="footer_text">Developed by Prasudhi &middot; 2027</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200 });
+        function downloadPDF() {
+            window.location.href = './images/Prasudhi.pdf';
+        }
+    </script>
+</body>
+</html>
